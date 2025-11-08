@@ -33,10 +33,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "payment": "tsx --env-file=.env scripts/send-payment.ts"
   },
   "dependencies": {
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.95.8",
+    "bs58": "^6.0.0",
     "next": "16.0.0",
+    "node-fetch": "^2.7.0",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "viem": "^2.38.5",
@@ -50,6 +55,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.0.0",
     "tailwindcss": "^4",
+    "tsx": "^4.19.2",
     "typescript": "^5"
   }
 }
