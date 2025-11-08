@@ -21,8 +21,9 @@ import {
   getAssociatedTokenAddress,
   TOKEN_PROGRAM_ID,
 } from "@solana/spl-token";
-import fetch from "node-fetch";
 import bs58 from "bs58";
+
+// Note: Node.js 18+ has built-in fetch, no need to import
 
 // ============= CONFIGURATION =============
 
